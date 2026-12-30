@@ -1,0 +1,12 @@
+FUNCTION_BLOCK FB_FTS_FTrig
+VAR_INPUT
+	CLK : BOOL;
+END_VAR
+VAR_OUTPUT
+	Q : BOOL;
+END_VAR
+VAR
+	fb : Standard.F_TRIG;
+END_VAR
+fb(CLK := CLK);
+Q := fb.Q;

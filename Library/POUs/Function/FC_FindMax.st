@@ -1,0 +1,2 @@
+FUNCTION FC_FindMax : BOOL
+;

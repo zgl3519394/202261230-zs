@@ -1,0 +1,6 @@
+TYPE U_FTS_IEEE754 :
+UNION
+    value : LREAL;
+    bits : LWORD;
+END_UNION
+END_TYPE
